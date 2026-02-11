@@ -1,0 +1,96 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Baloo 2', cursive;
+}
+
+html, body {
+  height: 100%;
+}
+
+/* Full-screen background */
+.container {
+  min-height: 100vh;
+  width: 100%;
+  background: url(/WhatsApp\ Image\ 2026-02-10\ at\ 5.37.26\ PM.jpeg) no-repeat center center / cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  padding: 16px;
+}
+
+/* Center box */
+.box {
+  background: rgba(240, 248, 255, 0.342);
+  border: 3px solid #6b63ff59;
+  border-radius: 22px;
+  padding: 22px 18px;
+  width: 100%;
+  max-width: 340px;
+  text-align: center;
+  box-shadow: 0 12px 28px rgba(0,0,0,0.25);
+}
+
+/* Text */
+.box h1 {
+  font-size: 24px;
+  margin-bottom: 8px;
+  color: #2d2d2d;
+}
+
+.box p {
+  font-size: 17px;
+  line-height: 1.4;
+  color: #555;
+  margin-bottom: 22px;
+}
+
+/* Buttons container */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  position: relative;
+}
+
+/* Buttons */
+.btn {
+  padding: 10px 22px;
+  border-radius: 30px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.25s ease, background 0.25s ease;
+  white-space: nowrap;
+}
+
+/* Aaho */
+.yes {
+  background: #6c63ff;
+  color: #fff;
+  text-decoration: none;
+}
+
+.yes:active,
+.yes:hover {
+  transform: scale(1.08);
+  background: #554eea;
+}
+
+/* Nahi */
+.no {
+  background: #ffd166;
+  color: #333;
+}
+
+/* Very small phones */
+@media (max-width: 360px) {
+  .box h1 {
+    font-size: 22px;
+  }
+  .box p {
+    font-size: 16px;
+  }
+}

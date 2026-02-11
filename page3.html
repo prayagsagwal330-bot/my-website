@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Memories 💭</title>
+
+  <!-- Cute font -->
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="page3.css">
+</head>
+<body>
+
+  <h1 class="title">
+    ye h sab man kre download kar lio <br>
+    varna move to the end vha ek last page ka button h vo dekh lio bas 🤍
+  </h1>
+
+  <!-- 🔽 GALLERY -->
+  <div class="gallery">
+
+    <div class="card">
+      <img src="/WhatsApp Image 2026-02-10 at 5.39.35 PM.jpeg" alt="memory">
+    </div>
+
+
+    <!-- 🔹 CARD 1 (PHOTO) -->
+    <div class="card">
+      <img src="/WhatsApp Image 2026-02-10 at 5.37.38 PM (1).jpeg" alt="memory">
+    </div>
+
+    <!-- 🔹 CARD 2 (PHOTO) -->
+    <div class="card">
+      <img src="/WhatsApp Image 2026-02-10 at 5.37.38 PM (2).jpeg" alt="memory">
+    </div>
+
+    <div class="card">
+      <img src="/WhatsApp Image 2026-02-10 at 5.37.38 PM.jpeg" alt="memory">
+    </div>
+
+
+    <!-- 🔹 CARD 3 (VIDEO) -->
+    <div class="card">
+      <video src="/WhatsApp Video 2026-02-10 at 5.37.29 PM.mp4" muted></video>
+    </div>
+
+    <div class="card">
+      <video src="/WhatsApp Video 2026-02-10 at 5.37.32 PM.mp4" muted></video>
+    </div>
+
+    <div class="card">
+      <video src="/WhatsApp Video 2026-02-10 at 5.37.34 PM.mp4" muted></video>
+    </div>
+
+    
+    <div class="card">
+      <video src="/WhatsApp Video 2026-02-10 at 5.37.37 PM.mp4" muted></video>
+    </div>
+
+
+
+    <!-- 👉 COPY ABOVE CARD BLOCK TO ADD MORE PHOTOS / VIDEOS -->
+
+  </div>
+
+  <!-- 🔍 FULLSCREEN VIEW -->
+  <div class="viewer" id="viewer">
+    <span class="close" onclick="closeViewer()">×</span>
+    <a id="downloadBtn" download>
+      <button class="download">Download</button>
+    </a>
+    <img id="viewerImg">
+    <video id="viewerVideo" controls></video>
+  </div>
+
+  <!-- 🔽 LAST BUTTON -->
+  <div class="end-btn">
+    <button onclick="location.href='last.html'">yo yo 😌</button>
+  </div>
+
+  <script>
+    const cards = document.querySelectorAll(".card img, .card video");
+    const viewer = document.getElementById("viewer");
+    const viewerImg = document.getElementById("viewerImg");
+    const viewerVideo = document.getElementById("viewerVideo");
+    const downloadBtn = document.getElementById("downloadBtn");
+
+    cards.forEach(item => {
+      item.addEventListener("click", () => {
+        viewer.style.display = "flex";
+
+        if (item.tagName === "IMG") {
+          viewerImg.src = item.src;
+          viewerImg.style.display = "block";
+          viewerVideo.style.display = "none";
+          downloadBtn.href = item.src;
+        } else {
+          viewerVideo.src = item.src;
+          viewerVideo.style.display = "block";
+          viewerImg.style.display = "none";
+          downloadBtn.href = item.src;
+        }
+      });
+    });
+
+    function closeViewer() {
+      viewer.style.display = "none";
+      viewerVideo.pause();
+    }
+  </script>
+
+</body>
+</html>

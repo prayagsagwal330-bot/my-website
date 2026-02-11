@@ -1,0 +1,68 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+}
+
+/* Background */
+.container {
+  min-height: 100vh;
+  width: 100%;
+  background: url(/WhatsApp\ Image\ 2026-02-10\ at\ 5.37.32\ PM.jpeg) no-repeat center center / cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 18px;
+}
+
+/* Glass effect card */
+.glass {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(8px);
+  border-radius: 26px;
+  padding: 26px 22px;
+  max-width: 520px;
+  width: 100%;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+  animation: softEntry 1.4s ease;
+}
+
+/* Text */
+.text {
+  font-family: 'Playfair Display', serif;
+  font-size: 17px;
+  line-height: 1.65;
+  color: #2f2f2f;
+  text-align: center;
+}
+
+/* Highlight name */
+.name {
+  font-family: 'Baloo 2', cursive;
+  font-size: 22px;
+  color: #6c63ff;
+  font-weight: 600;
+}
+
+/* Animation */
+@keyframes softEntry {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Small phones */
+@media (max-width: 360px) {
+  .text {
+    font-size: 15.5px;
+  }
+}
